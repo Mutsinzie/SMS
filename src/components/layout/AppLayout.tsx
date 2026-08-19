@@ -102,7 +102,7 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
       <aside className="hidden md:flex flex-col w-64 bg-slate-900 text-slate-200 border-r border-slate-800 shrink-0">
         {/* Brand Header */}
         <div className="h-16 flex items-center gap-3 px-6 border-b border-slate-800/80">
-          <div className="p-2 rounded-xl bg-indigo-600 text-white shadow-sm shadow-indigo-500/30">
+          <div className="p-2 rounded-xl bg-teal-600 text-white shadow-sm shadow-teal-500/30">
             <Boxes className="w-5 h-5" />
           </div>
           <div>
@@ -118,7 +118,7 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
               setQuickMovementProductId(undefined);
               setIsMovementModalOpen(true);
             }}
-            className="w-full flex items-center justify-center gap-2 py-2.5 px-4 bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-700 text-white text-xs font-bold rounded-xl shadow-md shadow-indigo-900/30 transition-all cursor-pointer"
+            className="w-full flex items-center justify-center gap-2 py-2.5 px-4 bg-teal-600 hover:bg-teal-500 active:bg-teal-700 text-white text-xs font-bold rounded-xl shadow-md shadow-teal-900/30 transition-all cursor-pointer"
           >
             <PlusCircle className="w-4 h-4" />
             Log Stock Movement
@@ -136,12 +136,12 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
                 onClick={() => onNavigate(item.id)}
                 className={`w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors cursor-pointer ${
                   isActive
-                    ? "bg-indigo-600/20 text-indigo-400 border border-indigo-500/30 shadow-inner"
+                    ? "bg-teal-600/20 text-teal-400 border border-teal-500/30 shadow-inner"
                     : "text-slate-400 hover:text-slate-100 hover:bg-slate-800/60"
                 }`}
               >
                 <div className="flex items-center gap-3">
-                  <Icon className={`w-4 h-4 ${isActive ? "text-indigo-400" : "text-slate-400"}`} />
+                  <Icon className={`w-4 h-4 ${isActive ? "text-teal-400" : "text-slate-400"}`} />
                   <span>{item.label}</span>
                 </div>
                 {item.badge !== undefined && (
@@ -158,7 +158,7 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
         <div className="p-3 border-t border-slate-800 bg-slate-950/40">
           <div className="flex items-center justify-between p-2 rounded-xl bg-slate-800/50 mb-2">
             <div className="flex items-center gap-2.5 min-w-0">
-              <div className="w-8 h-8 rounded-lg bg-indigo-500/20 text-indigo-300 flex items-center justify-center font-bold text-xs shrink-0 border border-indigo-500/30">
+              <div className="w-8 h-8 rounded-lg bg-teal-500/20 text-teal-300 flex items-center justify-center font-bold text-xs shrink-0 border border-teal-500/30">
                 {user?.name?.charAt(0) || "U"}
               </div>
               <div className="min-w-0 flex-1">
@@ -213,7 +213,7 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
                 setQuickMovementProductId(undefined);
                 setIsMovementModalOpen(true);
               }}
-              className="md:hidden flex items-center gap-1.5 py-1.5 px-3 bg-indigo-600 text-white text-xs font-bold rounded-lg"
+              className="md:hidden flex items-center gap-1.5 py-1.5 px-3 bg-teal-600 text-white text-xs font-bold rounded-lg"
             >
               <PlusCircle className="w-3.5 h-3.5" />
               Movement
@@ -286,7 +286,7 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
                           setIsNotificationsOpen(false);
                           onNavigate("reports");
                         }}
-                        className="w-full text-center text-xs font-semibold text-indigo-600 hover:text-indigo-800"
+                        className="w-full text-center text-xs font-semibold text-teal-600 hover:text-teal-800"
                       >
                         View Full Reorder Report →
                       </button>
@@ -319,7 +319,7 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
           <div className="w-72 bg-slate-900 text-white h-full flex flex-col p-4">
             <div className="flex items-center justify-between pb-4 border-b border-slate-800">
               <div className="flex items-center gap-2.5">
-                <div className="p-2 rounded-xl bg-indigo-600 text-white">
+                <div className="p-2 rounded-xl bg-teal-600 text-white">
                   <Boxes className="w-5 h-5" />
                 </div>
                 <span className="font-bold text-sm">StockMaster</span>
@@ -345,7 +345,7 @@ export const AppLayout: React.FC<AppLayoutProps> = ({
                     }}
                     className={`w-full flex items-center justify-between px-3.5 py-3 rounded-xl text-sm font-semibold transition-colors ${
                       isActive
-                        ? "bg-indigo-600 text-white"
+                        ? "bg-teal-600 text-white"
                         : "text-slate-300 hover:bg-slate-800"
                     }`}
                   >

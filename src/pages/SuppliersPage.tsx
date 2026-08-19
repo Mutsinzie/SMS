@@ -88,7 +88,7 @@ export const SuppliersPage: React.FC<SuppliersPageProps> = ({ onNavigate }) => {
               setEditingSupplier(null);
               setIsModalOpen(true);
             }}
-            className="flex items-center gap-1.5 px-4 py-2 bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white rounded-xl text-xs font-bold shadow-sm shadow-indigo-600/30 transition-all cursor-pointer"
+            className="flex items-center gap-1.5 px-4 py-2 bg-teal-600 hover:bg-teal-700 active:bg-teal-800 text-white rounded-xl text-xs font-bold shadow-sm shadow-teal-600/30 transition-all cursor-pointer"
           >
             <PlusCircle className="w-4 h-4" />
             Add Supplier
@@ -105,7 +105,7 @@ export const SuppliersPage: React.FC<SuppliersPageProps> = ({ onNavigate }) => {
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search suppliers by company name, contact person, or email..."
-            className="w-full pl-9 pr-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white"
+            className="w-full pl-9 pr-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white"
           />
         </div>
         <span className="text-xs text-slate-500 font-medium ml-auto">
@@ -116,7 +116,7 @@ export const SuppliersPage: React.FC<SuppliersPageProps> = ({ onNavigate }) => {
       {/* Suppliers Grid */}
       {isLoading ? (
         <div className="p-12 text-center text-slate-400">
-          <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-indigo-600" />
+          <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-teal-600" />
           Loading suppliers...
         </div>
       ) : filteredSuppliers.length === 0 ? (
@@ -170,7 +170,7 @@ export const SuppliersPage: React.FC<SuppliersPageProps> = ({ onNavigate }) => {
                   {s.email && (
                     <div className="flex items-center gap-2">
                       <Mail className="w-3.5 h-3.5 text-slate-400 shrink-0" />
-                      <a href={`mailto:${s.email}`} className="text-indigo-600 hover:underline truncate">
+                      <a href={`mailto:${s.email}`} className="text-teal-600 hover:underline truncate">
                         {s.email}
                       </a>
                     </div>
@@ -203,7 +203,7 @@ export const SuppliersPage: React.FC<SuppliersPageProps> = ({ onNavigate }) => {
 
                 <button
                   onClick={() => onNavigate("products")}
-                  className="text-xs font-semibold text-indigo-600 hover:text-indigo-800 flex items-center gap-1 cursor-pointer"
+                  className="text-xs font-semibold text-teal-600 hover:text-teal-800 flex items-center gap-1 cursor-pointer"
                 >
                   View in Catalog <ExternalLink className="w-3 h-3" />
                 </button>

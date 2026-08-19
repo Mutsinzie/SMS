@@ -84,7 +84,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
   if (isLoading || !product) {
     return (
       <div className="flex flex-col items-center justify-center min-h-[50vh] text-slate-500 gap-3">
-        <RefreshCw className="w-8 h-8 animate-spin text-indigo-600" />
+        <RefreshCw className="w-8 h-8 animate-spin text-teal-600" />
         <p className="text-sm font-medium">Loading product specifications & ledger...</p>
       </div>
     );
@@ -98,7 +98,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <button
           onClick={onBack}
-          className="inline-flex items-center gap-2 text-xs font-bold text-slate-600 hover:text-indigo-600 transition-colors cursor-pointer"
+          className="inline-flex items-center gap-2 text-xs font-bold text-slate-600 hover:text-teal-600 transition-colors cursor-pointer"
         >
           <ArrowLeft className="w-4 h-4" /> Back to Products Catalog
         </button>
@@ -260,7 +260,7 @@ export const ProductDetailPage: React.FC<ProductDetailPageProps> = ({
       <div className="bg-white rounded-2xl border border-slate-200/80 shadow-xs overflow-hidden">
         <div className="p-5 border-b border-slate-100 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <Clock className="w-4 h-4 text-indigo-600" />
+            <Clock className="w-4 h-4 text-teal-600" />
             <h2 className="text-sm font-bold text-slate-900">Stock Movement History</h2>
           </div>
           <span className="text-xs text-slate-500 font-medium">

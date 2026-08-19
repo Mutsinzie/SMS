@@ -153,7 +153,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
               setEditingProduct(null);
               setIsProductModalOpen(true);
             }}
-            className="flex items-center gap-1.5 px-4 py-2 bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white rounded-xl text-xs font-bold shadow-sm shadow-indigo-600/30 transition-all cursor-pointer"
+            className="flex items-center gap-1.5 px-4 py-2 bg-teal-600 hover:bg-teal-700 active:bg-teal-800 text-white rounded-xl text-xs font-bold shadow-sm shadow-teal-600/30 transition-all cursor-pointer"
           >
             <PlusCircle className="w-4 h-4" />
             Add New Product
@@ -172,7 +172,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search by product name, SKU, or specs..."
-              className="w-full pl-9 pr-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white transition-all"
+              className="w-full pl-9 pr-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white transition-all"
             />
           </div>
 
@@ -181,7 +181,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
             <select
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value)}
-              className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white"
+              className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white"
             >
               <option value="all">All Categories ({categories.length})</option>
               {categories.map((c) => (
@@ -197,7 +197,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
             <select
               value={selectedSupplier}
               onChange={(e) => setSelectedSupplier(e.target.value)}
-              className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white"
+              className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white"
             >
               <option value="all">All Suppliers ({suppliers.length})</option>
               {suppliers.map((s) => (
@@ -213,7 +213,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
             <select
               value={stockFilter}
               onChange={(e) => setStockFilter(e.target.value)}
-              className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white"
+              className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white"
             >
               <option value="all">All Stock Statuses</option>
               <option value="in_stock">In Stock Only</option>
@@ -279,7 +279,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
               {isLoading ? (
                 <tr>
                   <td colSpan={8} className="py-12 text-center text-slate-400">
-                    <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-indigo-600" />
+                    <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-teal-600" />
                     Loading products...
                   </td>
                 </tr>
@@ -298,7 +298,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
                     <td className="py-3.5 px-4">
                       <button
                         onClick={() => onNavigate("products", p.id)}
-                        className="font-bold text-slate-900 hover:text-indigo-600 text-left block text-sm transition-colors"
+                        className="font-bold text-slate-900 hover:text-teal-600 text-left block text-sm transition-colors"
                       >
                         {p.name}
                       </button>
@@ -361,7 +361,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onNavigate }) => {
                         <button
                           onClick={() => onNavigate("products", p.id)}
                           title="View Details & Ledger"
-                          className="p-1.5 text-slate-400 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition-colors cursor-pointer"
+                          className="p-1.5 text-slate-400 hover:text-teal-600 hover:bg-teal-50 rounded-lg transition-colors cursor-pointer"
                         >
                           <Eye className="w-4 h-4" />
                         </button>

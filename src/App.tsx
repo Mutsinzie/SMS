@@ -20,7 +20,7 @@ const MainApp: React.FC = () => {
   if (isLoading) {
     return (
       <div className="min-h-screen w-full bg-slate-950 flex flex-col items-center justify-center text-slate-400 gap-4">
-        <div className="p-3 bg-indigo-600/20 text-indigo-400 rounded-2xl animate-pulse">
+        <div className="p-3 bg-teal-600/20 text-teal-400 rounded-2xl animate-pulse">
           <Boxes className="w-8 h-8" />
         </div>
         <p className="text-xs font-semibold uppercase tracking-wider">Starting Inventory System...</p>

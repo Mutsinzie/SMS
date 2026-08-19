@@ -122,7 +122,7 @@ export const MovementsPage: React.FC<MovementsPageProps> = ({ onNavigate }) => {
           </button>
           <button
             onClick={() => setIsModalOpen(true)}
-            className="flex items-center gap-1.5 px-4 py-2 bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white rounded-xl text-xs font-bold shadow-sm shadow-indigo-600/30 transition-all cursor-pointer"
+            className="flex items-center gap-1.5 px-4 py-2 bg-teal-600 hover:bg-teal-700 active:bg-teal-800 text-white rounded-xl text-xs font-bold shadow-sm shadow-teal-600/30 transition-all cursor-pointer"
           >
             <PlusCircle className="w-4 h-4" />
             Record Movement
@@ -148,10 +148,10 @@ export const MovementsPage: React.FC<MovementsPageProps> = ({ onNavigate }) => {
         </div>
 
         <div className="p-4 bg-white rounded-2xl border border-slate-200/80 shadow-xs">
-          <span className="text-[11px] font-bold uppercase tracking-wider text-indigo-600">Net Stock Flow</span>
+          <span className="text-[11px] font-bold uppercase tracking-wider text-teal-600">Net Stock Flow</span>
           <p
             className={`text-xl font-bold mt-1 ${
-              totalInUnits - totalOutUnits >= 0 ? "text-indigo-600" : "text-amber-600"
+              totalInUnits - totalOutUnits >= 0 ? "text-teal-600" : "text-amber-600"
             }`}
           >
             {totalInUnits - totalOutUnits >= 0 ? `+${totalInUnits - totalOutUnits}` : totalInUnits - totalOutUnits}{" "}
@@ -171,7 +171,7 @@ export const MovementsPage: React.FC<MovementsPageProps> = ({ onNavigate }) => {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search product, SKU, reason, ref #..."
-              className="w-full pl-9 pr-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white transition-all"
+              className="w-full pl-9 pr-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white transition-all"
             />
           </div>
 
@@ -180,7 +180,7 @@ export const MovementsPage: React.FC<MovementsPageProps> = ({ onNavigate }) => {
             <select
               value={selectedProductId}
               onChange={(e) => setSelectedProductId(e.target.value)}
-              className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white"
+              className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white"
             >
               <option value="all">All Products ({products.length})</option>
               {products.map((p) => (
@@ -196,7 +196,7 @@ export const MovementsPage: React.FC<MovementsPageProps> = ({ onNavigate }) => {
             <select
               value={typeFilter}
               onChange={(e) => setTypeFilter(e.target.value as any)}
-              className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white"
+              className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white"
             >
               <option value="all">All Directions (IN & OUT)</option>
               <option value="IN">Stock IN Only (+)</option>
@@ -243,7 +243,7 @@ export const MovementsPage: React.FC<MovementsPageProps> = ({ onNavigate }) => {
               {isLoading ? (
                 <tr>
                   <td colSpan={7} className="py-12 text-center text-slate-400">
-                    <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-indigo-600" />
+                    <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-teal-600" />
                     Loading movement records...
                   </td>
                 </tr>
@@ -269,7 +269,7 @@ export const MovementsPage: React.FC<MovementsPageProps> = ({ onNavigate }) => {
                     <td className="py-3.5 px-4">
                       <button
                         onClick={() => onNavigate("products", m.productId)}
-                        className="font-bold text-slate-900 hover:text-indigo-600 text-left block text-xs truncate max-w-xs"
+                        className="font-bold text-slate-900 hover:text-teal-600 text-left block text-xs truncate max-w-xs"
                       >
                         {m.productName}
                       </button>

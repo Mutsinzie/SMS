@@ -139,7 +139,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
         {/* Header */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-slate-50/70">
           <div className="flex items-center gap-2.5">
-            <div className="p-2 rounded-lg bg-indigo-100 text-indigo-700">
+            <div className="p-2 rounded-lg bg-teal-100 text-teal-700">
               <Package className="w-5 h-5" />
             </div>
             <div>
@@ -173,7 +173,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                 <button
                   type="button"
                   onClick={handleAutoSKU}
-                  className="text-[11px] font-semibold text-indigo-600 hover:text-indigo-800 flex items-center gap-1"
+                  className="text-[11px] font-semibold text-teal-600 hover:text-teal-800 flex items-center gap-1"
                 >
                   <Wand2 className="w-3 h-3" /> Auto
                 </button>
@@ -183,7 +183,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                 required
                 value={formData.sku}
                 onChange={(e) => setFormData({ ...formData, sku: e.target.value.toUpperCase() })}
-                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-teal-500"
                 placeholder="e.g. ELEC-001"
               />
             </div>
@@ -197,7 +197,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                 required
                 value={formData.name}
                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
                 placeholder="e.g. Wireless Barcode Scanner"
               />
             </div>
@@ -212,7 +212,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
               <select
                 value={formData.categoryId}
                 onChange={(e) => setFormData({ ...formData, categoryId: e.target.value })}
-                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
               >
                 <option value="">-- No Category --</option>
                 {categories.map((c) => (
@@ -230,7 +230,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
               <select
                 value={formData.supplierId}
                 onChange={(e) => setFormData({ ...formData, supplierId: e.target.value })}
-                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
               >
                 <option value="">-- No Supplier Assigned --</option>
                 {suppliers.map((s) => (
@@ -258,7 +258,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                   required
                   value={formData.costPrice}
                   onChange={(e) => setFormData({ ...formData, costPrice: parseFloat(e.target.value) || 0 })}
-                  className="w-full px-3.5 py-2 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                  className="w-full px-3.5 py-2 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
                   placeholder="0.00"
                 />
               </div>
@@ -272,7 +272,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                   required
                   value={formData.unitPrice}
                   onChange={(e) => setFormData({ ...formData, unitPrice: parseFloat(e.target.value) || 0 })}
-                  className="w-full px-3.5 py-2 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                  className="w-full px-3.5 py-2 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
                   placeholder="0.00"
                 />
               </div>
@@ -302,7 +302,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                 required
                 value={formData.quantity}
                 onChange={(e) => setFormData({ ...formData, quantity: parseInt(e.target.value, 10) || 0 })}
-                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
                 placeholder="0"
               />
               <p className="text-[11px] text-slate-500 mt-1">
@@ -321,7 +321,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                 required
                 value={formData.reorderLevel}
                 onChange={(e) => setFormData({ ...formData, reorderLevel: parseInt(e.target.value, 10) || 0 })}
-                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
                 placeholder="10"
               />
               <p className="text-[11px] text-slate-500 mt-1">Triggers low-stock alerts when quantity reaches this value</p>
@@ -337,7 +337,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
               rows={2}
               value={formData.description}
               onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-              className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 resize-none"
+              className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 resize-none"
               placeholder="Specifications, physical storage bin location, package contents..."
             />
           </div>
@@ -355,7 +355,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
             <button
               type="submit"
               disabled={isSubmitting || !formData.name.trim() || !formData.sku.trim()}
-              className="px-5 py-2.5 text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 rounded-xl shadow-sm transition-all flex items-center gap-2 disabled:opacity-50"
+              className="px-5 py-2.5 text-sm font-semibold text-white bg-teal-600 hover:bg-teal-700 active:bg-teal-800 rounded-xl shadow-sm transition-all flex items-center gap-2 disabled:opacity-50"
             >
               {isSubmitting ? (
                 "Saving..."

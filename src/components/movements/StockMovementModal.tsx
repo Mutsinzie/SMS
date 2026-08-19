@@ -211,7 +211,7 @@ export const StockMovementModal: React.FC<StockMovementModalProps> = ({
               value={selectedProductId}
               onChange={(e) => setSelectedProductId(e.target.value)}
               disabled={isLoadingProducts}
-              className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-colors"
+              className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 transition-colors"
             >
               {products.map((p) => (
                 <option key={p.id} value={p.id}>
@@ -274,7 +274,7 @@ export const StockMovementModal: React.FC<StockMovementModalProps> = ({
                 required
                 value={quantity}
                 onChange={(e) => setQuantity(e.target.value === "" ? "" : parseInt(e.target.value, 10))}
-                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
                 placeholder="e.g. 25"
               />
             </div>
@@ -290,7 +290,7 @@ export const StockMovementModal: React.FC<StockMovementModalProps> = ({
                   step="0.01"
                   value={unitCost}
                   onChange={(e) => setUnitCost(e.target.value === "" ? "" : parseFloat(e.target.value))}
-                  className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                  className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
                   placeholder="Cost per unit"
                 />
               </div>
@@ -314,7 +314,7 @@ export const StockMovementModal: React.FC<StockMovementModalProps> = ({
             <select
               value={reason}
               onChange={(e) => setReason(e.target.value)}
-              className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+              className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500"
             >
               {(reasons[type] || []).map((r) => (
                 <option key={r} value={r}>
@@ -335,7 +335,7 @@ export const StockMovementModal: React.FC<StockMovementModalProps> = ({
                 required
                 value={customReason}
                 onChange={(e) => setCustomReason(e.target.value)}
-                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
                 placeholder="Describe reason for stock change..."
               />
             </div>
@@ -350,7 +350,7 @@ export const StockMovementModal: React.FC<StockMovementModalProps> = ({
               type="text"
               value={referenceNumber}
               onChange={(e) => setReferenceNumber(e.target.value)}
-              className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
               placeholder="e.g. PO-2026-089, INV-4412, SO-901"
             />
           </div>

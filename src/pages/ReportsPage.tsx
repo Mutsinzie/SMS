@@ -216,7 +216,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
           </button>
           <button
             onClick={handleExportCSV}
-            className="flex items-center gap-1.5 px-3.5 py-2 bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white rounded-xl text-xs font-bold shadow-sm shadow-indigo-600/30 transition-all cursor-pointer"
+            className="flex items-center gap-1.5 px-3.5 py-2 bg-teal-600 hover:bg-teal-700 active:bg-teal-800 text-white rounded-xl text-xs font-bold shadow-sm shadow-teal-600/30 transition-all cursor-pointer"
           >
             <Download className="w-4 h-4" />
             Export CSV
@@ -230,7 +230,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
           onClick={() => setActiveTab("low-stock")}
           className={`pb-3 px-4 text-xs font-bold uppercase tracking-wider border-b-2 transition-colors cursor-pointer flex items-center gap-2 ${
             activeTab === "low-stock"
-              ? "border-indigo-600 text-indigo-600"
+              ? "border-teal-600 text-teal-600"
               : "border-transparent text-slate-500 hover:text-slate-800"
           }`}
         >
@@ -247,7 +247,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
           onClick={() => setActiveTab("valuation")}
           className={`pb-3 px-4 text-xs font-bold uppercase tracking-wider border-b-2 transition-colors cursor-pointer flex items-center gap-2 ${
             activeTab === "valuation"
-              ? "border-indigo-600 text-indigo-600"
+              ? "border-teal-600 text-teal-600"
               : "border-transparent text-slate-500 hover:text-slate-800"
           }`}
         >
@@ -259,11 +259,11 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
           onClick={() => setActiveTab("movements")}
           className={`pb-3 px-4 text-xs font-bold uppercase tracking-wider border-b-2 transition-colors cursor-pointer flex items-center gap-2 ${
             activeTab === "movements"
-              ? "border-indigo-600 text-indigo-600"
+              ? "border-teal-600 text-teal-600"
               : "border-transparent text-slate-500 hover:text-slate-800"
           }`}
         >
-          <ArrowLeftRight className="w-4 h-4 text-indigo-500" />
+          <ArrowLeftRight className="w-4 h-4 text-teal-500" />
           3. Movement & Flow Audit
         </button>
       </div>
@@ -284,8 +284,8 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
             </div>
 
             <div className="p-4 bg-white rounded-2xl border border-slate-200/80 shadow-xs">
-              <span className="text-xs font-bold uppercase tracking-wider text-indigo-600">Est. Reorder Budget</span>
-              <p className="text-2xl font-bold text-indigo-600 mt-1">
+              <span className="text-xs font-bold uppercase tracking-wider text-teal-600">Est. Reorder Budget</span>
+              <p className="text-2xl font-bold text-teal-600 mt-1">
                 {formatCurrency(lowStockData.summary.totalEstimatedReorderCost)}
               </p>
             </div>
@@ -311,7 +311,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
                   {isLoading ? (
                     <tr>
                       <td colSpan={8} className="py-12 text-center text-slate-400">
-                        <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-indigo-600" />
+                        <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-teal-600" />
                         Generating reorder recommendations...
                       </td>
                     </tr>
@@ -329,7 +329,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
                         <td className="py-3.5 px-4">
                           <button
                             onClick={() => onNavigate("products", item.id)}
-                            className="font-bold text-slate-900 hover:text-indigo-600 text-left block text-xs truncate max-w-xs"
+                            className="font-bold text-slate-900 hover:text-teal-600 text-left block text-xs truncate max-w-xs"
                           >
                             {item.name}
                           </button>
@@ -342,7 +342,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
                         <td className="py-3.5 px-4 text-right text-xs font-bold text-rose-600">
                           {item.deficit > 0 ? `-${item.deficit}` : "0"}
                         </td>
-                        <td className="py-3.5 px-4 text-right text-xs font-bold text-indigo-600">
+                        <td className="py-3.5 px-4 text-right text-xs font-bold text-teal-600">
                           +{item.suggestedReorder} units
                         </td>
                         <td className="py-3.5 px-4 text-right text-xs font-semibold text-slate-700">
@@ -399,8 +399,8 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
             </div>
 
             <div className="p-4 bg-white rounded-2xl border border-slate-200/80 shadow-xs">
-              <span className="text-xs font-bold uppercase tracking-wider text-indigo-600">Gross Margin Potential</span>
-              <p className="text-2xl font-bold text-indigo-600 mt-1">
+              <span className="text-xs font-bold uppercase tracking-wider text-teal-600">Gross Margin Potential</span>
+              <p className="text-2xl font-bold text-teal-600 mt-1">
                 {formatCurrency(valuationData.summary.totalPotentialProfit)}{" "}
                 <span className="text-xs text-slate-500 font-normal">
                   ({valuationData.summary.overallMarginPercent}%)
@@ -451,7 +451,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
                   {isLoading ? (
                     <tr>
                       <td colSpan={8} className="py-12 text-center text-slate-400">
-                        <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-indigo-600" />
+                        <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-teal-600" />
                         Calculating portfolio valuation...
                       </td>
                     </tr>
@@ -467,7 +467,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
                         <td className="py-3.5 px-4">
                           <button
                             onClick={() => onNavigate("products", item.id)}
-                            className="font-bold text-slate-900 hover:text-indigo-600 text-left block text-xs truncate max-w-xs"
+                            className="font-bold text-slate-900 hover:text-teal-600 text-left block text-xs truncate max-w-xs"
                           >
                             {item.name}
                           </button>
@@ -487,7 +487,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
                         <td className="py-3.5 px-4 text-right text-xs font-bold text-emerald-600">
                           {formatCurrency(item.totalRetailValue)}
                         </td>
-                        <td className="py-3.5 px-4 text-right text-xs font-bold text-indigo-600">
+                        <td className="py-3.5 px-4 text-right text-xs font-bold text-teal-600">
                           {item.marginPercent}%
                         </td>
                       </tr>
@@ -557,10 +557,10 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
             </div>
 
             <div className="p-4 bg-white rounded-2xl border border-slate-200/80 shadow-xs">
-              <span className="text-xs font-bold uppercase tracking-wider text-indigo-600">Net Inventory Delta</span>
+              <span className="text-xs font-bold uppercase tracking-wider text-teal-600">Net Inventory Delta</span>
               <p
                 className={`text-2xl font-bold mt-1 ${
-                  movementsData.summary.netUnitChange >= 0 ? "text-indigo-600" : "text-amber-600"
+                  movementsData.summary.netUnitChange >= 0 ? "text-teal-600" : "text-amber-600"
                 }`}
               >
                 {movementsData.summary.netUnitChange >= 0
@@ -590,7 +590,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
                   {isLoading ? (
                     <tr>
                       <td colSpan={7} className="py-12 text-center text-slate-400">
-                        <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-indigo-600" />
+                        <RefreshCw className="w-6 h-6 animate-spin mx-auto mb-2 text-teal-600" />
                         Generating movements audit...
                       </td>
                     </tr>
@@ -610,7 +610,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate }) => {
                         <td className="py-3.5 px-4">
                           <button
                             onClick={() => onNavigate("products", m.productId)}
-                            className="font-bold text-slate-900 hover:text-indigo-600 text-left block text-xs truncate max-w-xs"
+                            className="font-bold text-slate-900 hover:text-teal-600 text-left block text-xs truncate max-w-xs"
                           >
                             {m.productName}
                           </button>

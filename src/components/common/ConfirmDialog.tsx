@@ -79,7 +79,7 @@ export const ConfirmDialog: React.FC<ConfirmDialogProps> = ({
                       ? "bg-rose-600 hover:bg-rose-700 active:bg-rose-800"
                       : variant === "warning"
                       ? "bg-amber-600 hover:bg-amber-700 active:bg-amber-800"
-                      : "bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800"
+                      : "bg-teal-600 hover:bg-teal-700 active:bg-teal-800"
                   } disabled:opacity-50`}
                 >
                   {isLoading ? "Processing..." : confirmText}
