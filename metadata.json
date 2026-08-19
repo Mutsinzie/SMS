@@ -1,0 +1,6 @@
+{
+  "name": "Inventory & Stock Manager",
+  "description": "Production-ready inventory and stock management system for small businesses to track products, stock levels, suppliers, and stock movements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
